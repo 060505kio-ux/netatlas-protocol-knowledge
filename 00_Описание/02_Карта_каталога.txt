@@ -1,0 +1,50 @@
+КАРТА КАТАЛОГА PROTOCOL EXPLORER
+
+Сайт заявляет 39 карточек: Core — 11, Application — 19, Security — 9.
+
+CORE — ОСНОВНЫЕ СЕТЕВЫЕ ПРОТОКОЛЫ
+01 TCP — 01_Core_Protocols/TCP.txt
+02 UDP — 01_Core_Protocols/UDP.txt
+03 QUIC — 01_Core_Protocols/QUIC.txt
+04 IP — 01_Core_Protocols/IP.txt
+05 IPv6 — 01_Core_Protocols/IPv6.txt
+06 BGP — 01_Core_Protocols/BGP.txt
+07 ICMP — 01_Core_Protocols/ICMP.txt
+08 IGMP — 01_Core_Protocols/IGMP.txt
+09 NTP — 01_Core_Protocols/NTP.txt
+10 Ethernet — 01_Core_Protocols/Ethernet.txt
+11 PPPoE — 01_Core_Protocols/PPPoE.txt
+
+APPLICATION — ПРИКЛАДНЫЕ ПРОТОКОЛЫ
+01 HTTP — 02_Application_Protocols/HTTP.txt
+02 WebSocket — 02_Application_Protocols/WebSocket.txt
+03 WebRTC — 02_Application_Protocols/WebRTC.txt
+04 SIP — 02_Application_Protocols/SIP.txt
+05 RTSP — 02_Application_Protocols/RTSP.txt
+06 RTMP — 02_Application_Protocols/RTMP.txt
+07 DNS — 02_Application_Protocols/DNS.txt
+08 DHCP — 02_Application_Protocols/DHCP.txt
+09 SMTP — 02_Application_Protocols/SMTP.txt
+10 POP3 — 02_Application_Protocols/POP3.txt
+11 IMAP — 02_Application_Protocols/IMAP.txt
+12 FTP — 02_Application_Protocols/FTP.txt
+13 SMB — 02_Application_Protocols/SMB.txt
+14 Modbus — 02_Application_Protocols/Modbus.txt
+15 Captive Portal — 02_Application_Protocols/Captive_Portal.txt
+16 HTTP Proxy — 02_Application_Protocols/HTTP_Proxy.txt
+17 SOCKS5 — 02_Application_Protocols/SOCKS5.txt
+18 Reverse Proxy — 02_Application_Protocols/Reverse_Proxy.txt
+19 DNS over HTTPS — 02_Application_Protocols/DoH.txt
+
+SECURITY — ПРОТОКОЛЫ И МЕХАНИЗМЫ БЕЗОПАСНОСТИ
+01 HTTPS — 03_Security_Protocols/HTTPS.txt
+02 DNSSEC — 03_Security_Protocols/DNSSEC.txt
+03 Wi-Fi — 03_Security_Protocols/Wi-Fi.txt
+04 WPA3 — 03_Security_Protocols/WPA3.txt
+05 RADIUS — 03_Security_Protocols/RADIUS.txt
+06 SSH — 03_Security_Protocols/SSH.txt
+07 TLS_SSL — 03_Security_Protocols/TLS_SSL.txt
+08 WireGuard — 03_Security_Protocols/WireGuard.txt
+09 IPsec — 03_Security_Protocols/IPsec.txt
+
+Примечание: распределение по папкам в NetAtlas является организацией конспекта. Некоторые технологии пересекают несколько уровней модели OSI и не ограничиваются одной функцией.
